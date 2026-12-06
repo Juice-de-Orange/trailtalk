@@ -1,5 +1,8 @@
 # trailtalk — a LoRa field communicator with its own firmware, phone bridge and dashboard
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 trailtalk turns two (or more) **LilyGO T-Echo** boards (nRF52840 + SX1262, EU 868 MHz,
 e-paper) into a small encrypted text, position and telemetry link that works without any network.
 Everything is written from scratch — no Meshtastic, no SoftRF: the radio protocol, the firmware,
@@ -231,7 +234,7 @@ was actually sent with ([#39](https://github.com/Juice-de-Orange/trailtalk/issue
 
 ## Contributing
 
-Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Radio behaviour
+Contribution conventions are in [CONTRIBUTING.md](CONTRIBUTING.md). Radio behaviour
 changes need a bench test with two devices before they count as done. Security problems: see
 [SECURITY.md](SECURITY.md).
 
